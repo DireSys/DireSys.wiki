@@ -21,4 +21,5 @@
 >   Each level should require some problem solving, backtracking, etc. For example, opening locked doors, shutting off security systems, turning on power, running from monster, etc. We can organize the level progression first, then apply the progression when laying out the rooms, etc.
 >   We should introduce a new mechanic or advance the atmosphere each level.
 >   The monster AI should create some suspense with noise, knowing when to do it (with some randomness, of course), as well as know when to appear (e.g. using a cooldown, or collision events).
+
 -- @jkiv (13:26 2016/09/29)
