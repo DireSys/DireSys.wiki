@@ -25,7 +25,7 @@ For each: Up/Left, Up/Right, Down/Left, Down/Right
 * Level tileset(s)
 * Item sprites
 
-## Audio
+## Audio (max. 4 channels?)
 
 * Ambient (safe)
 * Ambient (danger)
