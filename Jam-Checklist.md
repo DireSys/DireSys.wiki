@@ -1,0 +1,35 @@
+##Level Design
+
+* Intro / Intro to monster
+* Evading monster
+* Final fight/escape
+
+##Sprites + Animations
+
+* Hero idle
+* Hero run/walk
+* Monster idle
+* Monster walk
+* Monster run
+* Monster attack
+
+For each: Up/Left, Up/Right, Down/Left, Down/Right
+
+* Lighting tiles
+
+## Audio
+
+* Ambient (safe)
+* Ambient (danger)
+* Hero walk/run
+* Door open
+* Switch activated
+* Item switched
+* Item collected
+* Proximity "Beep"
+* Monster walk
+* Monster spook (vents, etc.)
+* Monster run
+* Monster scream
+* Monster attack
+* Alarm
