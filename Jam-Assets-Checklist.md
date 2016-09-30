@@ -9,7 +9,7 @@
 * Evading monster
 * Final fight/escape
 
-##Sprites + Animations
+##Sprites + Animations (max. 40x 8x8?)
 
 * Hero idle
 * Hero run/walk
