@@ -1,3 +1,8 @@
+## Fonts
+
+* Large text
+* Small text (5x5)
+
 ##Level Design
 
 * Intro / Intro to monster
