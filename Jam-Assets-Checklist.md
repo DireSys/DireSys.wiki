@@ -17,6 +17,9 @@ For each: Up/Left, Up/Right, Down/Left, Down/Right
 
 * Lighting tiles
 
+* Level tileset(s)
+* Item sprites
+
 ## Audio
 
 * Ambient (safe)
