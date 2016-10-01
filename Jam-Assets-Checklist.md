@@ -29,17 +29,17 @@ For each: Up/Left, Up/Right, Down/Left, Down/Right
 
 ## Audio (max. 4 channels?)
 
-* Ambient (safe)
-* Ambient (danger)
-* Hero walk/run
-* Door open
+* Ambient (safe) &#x2611;
+* Ambient (danger) &#x2611;
+* Hero walk/run &#x2611;
+* Door open &#x2611;
 * Switch activated
 * Item switched
 * Item collected
-* Proximity "Beep"
-* Monster walk
+* Proximity "Beep" &#x2611;
+* Monster walk &#x2611;
 * Monster spook (vents, etc.)
 * Monster run
 * Monster scream
 * Monster attack
-* Alarm
+* Alarm &#x2611;
