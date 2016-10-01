@@ -1,4 +1,4 @@
-Checkmark: <span style="color: #6c6">&#x2611;</style>
+Checkmark: &#x2611;
 
 ## Fonts
 
