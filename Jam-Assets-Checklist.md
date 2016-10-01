@@ -1,3 +1,5 @@
+Checkmark: <span style="color: #6c6">&#x2611;</style>
+
 ## Fonts
 
 * Large text
